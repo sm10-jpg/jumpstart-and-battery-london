@@ -1,21 +1,30 @@
 <!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jump Start and Car Battery Replacement London</title><meta name="description" content="Mobile car jump starts and battery replacement across London."><link rel="stylesheet" href="style.css"></head><body>
-<header><a href="index.html"><b>SparkStart London</b></a><nav><a href="index.html#book">Book</a> &nbsp; <a href="template.html">Jump start and battery</a></nav></header>
-<section class="hero"><h1>Flat battery in London?</h1><p>We come to your home, work or roadside to jump start your car or fit a new battery.</p><p>What happens when you turn the key?</p>
-<div class="pick">
-<button type="button" aria-pressed="false" data-problem="Car won't start" data-advice="Likely a flat battery or loose connection. A jump start and battery test is the place to begin.">No lights or sound</button>
-<button type="button" aria-pressed="false" data-problem="Clicking noise" data-advice="Usually not enough power to turn the starter. Stop trying and book a test.">Rapid clicking</button>
-<button type="button" aria-pressed="false" data-problem="Lights left on" data-advice="A jump start will often do it. We can test whether the battery recovered.">I left something on</button>
-</div><p id="advice" role="status"></p><a class="btn" href="#book">Request a van</a></section>
-<section><h2>What we do at your car</h2><div class="rows"><h3>Jump start</h3><p>Safe start with a professional booster pack, then a battery check.</p><h3>Battery test</h3><p>We check battery health and charging, so you know if it was the battery or the alternator.</p><h3><a href="template.html">New battery</a></h3><p>Matched to your car, including stop-start types. Price agreed before fitting.</p></div></section>
-<section class="band"><h2>Where we go</h2><p>Central, North, South, East and West London, and out to the M25.</p></section>
-<section id="book"><h2>Request a van</h2><form id="help">
-<label>Name<input name="name" required></label>
-<label>Phone<input name="phone" type="tel" required></label>
-<label>Postcode or road<input name="location" required></label>
-<button type="button" id="gps">Add my current location</button>
-<label>Problem<select name="problem"><option>Car won't start</option><option>Clicking noise</option><option>Lights left on</option><option>New battery</option></select></label>
-<label>Car make, model and year<input name="car"></label>
-<button>Send request on WhatsApp</button><small>Opens WhatsApp with your details. Press send there to request help.</small></form></section>
-<section><h2>Questions drivers ask</h2><details><summary>How long will you take?</summary><p>We give you an arrival estimate when we confirm, based on where you are and traffic.</p></details><details><summary>What does it cost?</summary><p>We quote before we set off.</p></details><details><summary>Is it safe to wait in my car?</summary><p>If you are on a motorway or in danger, get behind the barrier if you can and call 999.</p></details></section>
-<footer>SparkStart London. Mobile jump starts and car batteries.</footer><a class="btn call" href="tel:+447000000000">Call 07000 000000</a><script src="script.js"></script></body></html>
+<title>Jump Start and Car Battery Replacement London</title>
+<meta name="description" content="Mobile car jump starts and battery replacement across London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html"><b>SparkStart London</b></a>
+<nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#book">Book</a></nav></header>
+
+<section class="hero home">
+  <div>
+    <h1>Flat battery? We come to you.</h1>
+    <p class="lead">Mobile jump starts and battery replacement across London, at home, at work or at the roadside.</p>
+    <p><b>What happens when you turn the key?</b></p>
+    <div class="pick">
+      <button type="button" aria-pressed="false" data-problem="Car won't start" data-advice="Likely a flat battery or loose connection. A jump start and battery test is the place to begin.">Nothing at all</button>
+      <button type="button" aria-pressed="false" data-problem="Clicking noise" data-advice="Usually not enough power to turn the starter. Stop trying and book a test.">Rapid clicking</button>
+      <button type="button" aria-pressed="false" data-problem="Lights left on" data-advice="A jump start will often do it. We can test whether the battery recovered.">I left something on</button>
+    </div>
+    <p id="advice" role="status"></p>
+  </div>
+  <div class="card" id="book">
+    <h2>Request a van</h2>
+    <form id="help">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Postcode or road<input name="location" required></label>
+      <button type="button" id="gps" class="ghost">Add my current location</button>
+      <label>Problem<select name="problem"><option>Car won't start</option><option>Clicking noise</option><option>Lights left on</option><option>New battery</option></select></label>
+      <label>Car make, model and year<input
