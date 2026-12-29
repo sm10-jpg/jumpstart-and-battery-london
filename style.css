@@ -50,3 +50,7 @@ section[id],div[id=book]{scroll-margin-top:110px}
 .cta{text-align:center}.cta h2{margin-bottom:8px}.cta p{margin-inline:auto}
 footer{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-block:48px}
 footer a{display:block;color:#fff;font-weight:400;margin-top:8px}
+.btn.outline{background:transparent;border-color:#fff;color:#fff}
+.ticks{list-style:none;padding:0;margin-top:20px}
+.ticks li::before{content:"✓ ";color:var(--amber);font-weight:800}
+.home{align-items:start}
